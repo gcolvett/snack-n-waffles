@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snack'N Waffles | Wild Blueberry</title>
+
+    <!-- link stylesheet -->
+    <link rel="stylesheet" href="input.css">
+    <link rel="stylesheet" href="output.css">
+
+    <!-- Google  Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Asap:ital,wght@0,100..900;1,100..900&family=Just+Another+Hand&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="icon-menu" viewBox="0 0 24 24">
+            <line x1="4" x2="20" y1="12" y2="12" />
+            <line x1="4" x2="20" y1="6" y2="6" />
+            <line x1="4" x2="20" y1="18" y2="18" />
+        </symbol>
+        <symbol id="icon-x" viewBox="0 0 24 24">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+        </symbol>
+        <symbol id="icon-search" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8" />
+            <path d="m21 21-4.3-4.3" />
+        </symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24">
+            <path d="m9 18 6-6-6-6" />
+        </symbol>
+        <symbol id="icon-star" viewBox="0 0 24 24">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+        </symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24">
+            <path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077" />
+        </symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24">
+            <path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z" />
+        </symbol>
+        <symbol id="icon-tiktok" viewBox="0 0 24 24">
+            <path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z" />
+        </symbol>
+    </svg>
+
+    <!-- HEADER -->
+
+    <header class="h-[60px] xl:h-24 w-full fixed bg-primary border-b border-b-solid border-b-white text-[20px] font-bold px-[5%] flex items-center justify-between z-[997]">
+        <div>
+            <img class="w-45 absolute top-0 left-1/2 transform -translate-x-1/2" src="images/Color_320x.png" alt="">
+        </div>
+        <nav class="w-full flex justify-between items-center">
+            <div id="mobile-icon" class="xl:hidden flex h-[20px] cursor-pointer">
+                <svg class="fill-white w-[20px]" viewBox="0 0 25 25">
+                    <path d="M0 4.062h25v2H0zm0 7h25v2H0zm0 7h25v2H0z"></path>
+                </svg>
+            </div>
+            <ul id="desktop-menu" class="xl:flex hidden gap-7 text-white uppercase font-headings font-bold tracking-widest text-[18px]">
+                <li><a href="">Snack'N Waffles</a></li>
+                <li><a href="">Stuffed Waffles</a></li>
+                <li><a href="">Food Service</a></li>
+            </ul>
+            <svg class="xl:flex hidden fill-white h-10 w-6.75" aria-hidden="true" focusable="false" role="presentation" viewBox="0 0 16 16">
+                <path d="M16 14.864L14.863 16l-4.24-4.241a6.406 6.406 0 01-4.048 1.392 6.61 6.61 0 01-4.65-1.925A6.493 6.493 0 01.5 9.098 6.51 6.51 0 010 6.575a6.536 6.536 0 011.922-4.652A6.62 6.62 0 014.062.5 6.52 6.52 0 016.575 0 6.5 6.5 0 019.1.5c.8.332 1.51.806 2.129 1.423a6.454 6.454 0 011.436 2.13 6.54 6.54 0 01.498 2.522c0 1.503-.468 2.853-1.4 4.048L16 14.864zM3.053 10.091c.973.972 2.147 1.461 3.522 1.461 1.378 0 2.551-.489 3.525-1.461.968-.967 1.45-2.138 1.45-3.514 0-1.37-.482-2.545-1.45-3.524-.981-.968-2.154-1.45-3.525-1.45-1.376 0-2.547.483-3.513 1.45-.973.973-1.46 2.146-1.46 3.523 0 1.375.483 2.548 1.45 3.515z"></path>
+            </svg>
+        </nav>
+    </header>
+
+    <div id="overlay" class="hidden bg-primary top-0 w-[100vw] h-[100vh] z-[998] opacity-[.6]"></div>
+    <div id="overlay-blur" class="hidden backdrop-blur-[10px]"></div>
+
+    <!-- MOBILE MENU -->
+
+    <div id="mobile-menu" class="hidden bg-primary fixed top-0 h-[100vh] z-[999] xl:w-[750px] w-[375px]">
+        <ul class="flex flex-col text-white uppercase font-headings font-bold tracking-widest text-[18px]">
+            
+            <!-- CLOSE -->
+
+            <li class="h-[60px] px-[30px] flex items-center justify-end">
+                <div class="h-[28px] cursor-pointer">
+                    <svg id="mobile-icon-close" class="fill-white h-[28px]" viewBox="0 0 15 15">
+                        <path fill-rule="evenodd" d="M2.06 1l12.02 12.021-1.06 1.061L1 2.062z"></path><path d="M1 13.02L13.022 1l1.061 1.06-12.02 12.02z"></path>
+                    </svg>
+                </div>
+            </li>
+            <li class="flex items-center justify-between h-[60px] border-t border-solid border-b-white px-[30px]">
+                <div class="search-bar w-full flex items-center justify-between">
+                    <input type="search" placeholder="Search…" autocomplete="off" data-nad-faq-external-search="" class="text-[16px] font-medium italic border-0 outline-0">
+                    <span id="search-icon" aria-hidden="true">
+                        <svg class="fill-white h-10 w-6.75" aria-hidden="true" focusable="false" role="presentation" viewBox="0 0 16 16">
+                            <path d="M16 14.864L14.863 16l-4.24-4.241a6.406 6.406 0 01-4.048 1.392 6.61 6.61 0 01-4.65-1.925A6.493 6.493 0 01.5 9.098 6.51 6.51 0 010 6.575a6.536 6.536 0 011.922-4.652A6.62 6.62 0 014.062.5 6.52 6.52 0 016.575 0 6.5 6.5 0 019.1.5c.8.332 1.51.806 2.129 1.423a6.454 6.454 0 011.436 2.13 6.54 6.54 0 01.498 2.522c0 1.503-.468 2.853-1.4 4.048L16 14.864zM3.053 10.091c.973.972 2.147 1.461 3.522 1.461 1.378 0 2.551-.489 3.525-1.461.968-.967 1.45-2.138 1.45-3.514 0-1.37-.482-2.545-1.45-3.524-.981-.968-2.154-1.45-3.525-1.45-1.376 0-2.547.483-3.513 1.45-.973.973-1.46 2.146-1.46 3.523 0 1.375.483 2.548 1.45 3.515z"></path>
+                        </svg>
+                    </span>
+                </div>
+            </li>
+            <li class="flex items-center justify-between h-[60px] border-t border-solid border-b-white px-[30px]">
+                <a href="" class="w-full flex items-center justify-between">
+                    <span class="text-[28px]">Snack'N Waffles</span>
+                    <svg class="fill-white h-[30px]" viewBox="0 0 9 15">
+                        <path fill-rule="evenodd" d="M6.875 7.066L.87 1.06 1.93 0l6.006 6.005L7.94 6 9 7.06l-.004.006.005.005-1.06 1.06-.006-.004-6.005 6.005-1.061-1.06 6.005-6.006z"></path>
+                    </svg>
+                </a>
+            </li>
+            <li class="flex items-center justify-between h-[60px] flex items-center border-t border-solid border-b-white px-[30px]">
+                <a href="" class="w-full flex items-center justify-between">
+                    <span class="text-[28px]">Stuffed Waffles</span>
+                    <span>
+                        <svg class="fill-white h-[30px]" viewBox="0 0 9 15">
+                            <path fill-rule="evenodd" d="M6.875 7.066L.87 1.06 1.93 0l6.006 6.005L7.94 6 9 7.06l-.004.006.005.005-1.06 1.06-.006-.004-6.005 6.005-1.061-1.06 6.005-6.006z"></path>
+                        </svg>
+                    </span>
+                </a>
+            </li>
+            <li class="flex items-center justify-between h-[60px] border-t border-b border-solid border-b-white px-[30px]">
+                <a href="" class="w-full">
+                    <span class="text-[28px]">Food Service</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+    
+    <main class="pt-[60px] xl:pt-24">
+
+        <!-- HERO -->
+
+        <section class="bg-primary flex xl:h-[600px] md:h-[500px] h-[250px] justify-between items-end">
+            <img src="images/blueberrywaffle-1636048749418.png" alt="" class="xl:block hidden w-[400px] transition hover:rotate-3 hover:scale-110 z-996">
+            <div class="absolute xl:h-[600px] md:h-[500px] h-[150px] left-1/2 transform -translate-x-1/2 text-white w-[100%] flex flex-col items-center justify-center text-center z-995">
+                <h1 class="font-headings uppercase xl:text-8xl text-5xl font-bold mb-5 tracking-wider">Wild<br class="xl:block hidden"> Blueberry!</h1>
+                <h2 class="md:flex hidden subtitle uppercase font-accent text-5xl">Ready to eat,</h2>
+                <h2 class="md:flex hidden subtitle uppercase font-accent text-5xl">already sweet!</h2>
+            </div>
+            <img src="images/blueberryoverwrap-1673462256465.png" alt="" class="xl:block hidden w-[500px] transition hover:rotate-3 hover:scale-110 z-996">
+        </section>
+
+        <!-- PRODUCT -->
+
+        <section class="flex flex-col md:flex-row justify-center px-[8%] py-[50px] gap-[85px]">
+            <div class="flex flex-col gap-[50px] lg:gap-[10px] items-center">
+                <div class="lg:w-[602px] lg:shrink-0">
+                    <img id="gallery-focus" src="images/WildBlueberry1_93d9cc1c-261b-4c00-9ff6-2c688f1a89b4.png" alt="">
+                </div>
+                <div class="hidden lg:flex gap-[6px]">
+                    <img id="gallery-1" src="images/WildBlueberry1_93d9cc1c-261b-4c00-9ff6-2c688f1a89b4.png" alt="" class="cursor-pointer w-[111.2px] h-[111.2px] active hover:border-4 hover:border-solid hover:border-border">
+                    <img id="gallery-2" src="images/WildBlueberry3_9358a369-c55b-4f3b-9180-fefbdf5c14d2.png" alt="" class="cursor-pointer w-[111.2px] h-[111.2px] hover:border-4 hover:border-solid hover:border-border">
+                    <img id="gallery-3" src="images/WildBlueberry-Lunch.jpg" alt="" class="cursor-pointer w-[111.2px] h-[111.2px] hover:border-4 hover:border-solid hover:border-border">
+                    <img id="gallery-4" src="images/WildBlueberry_3ad3568c-cf9b-4700-af87-5a0572c8e383.jpg" alt="" class="cursor-pointer w-[111.2px] h-[111.2px] hover:border-4 hover:border-solid hover:border-border">
+                    <img id="gallery-5" src="images/WildBlueberry2.jpg" alt="" class="cursor-pointer w-[111.2px] h-[111.2px] hover:border-4 hover:border-solid hover:border-border">
+                </div>
+                <div class="flex gap-[6px] lg:hidden items-center">
+                    <button id="gallery-cir-1" class="cursor-pointer w-[10px] h-[10px] rounded-full bg-black opacity-50 active-cir"></button>
+                    <button id="gallery-2" class="cursor-pointer w-[10px] h-[10px] rounded-full bg-black opacity-50"></button>
+                    <button id="gallery-3" class="cursor-pointer w-[10px] h-[10px] rounded-full bg-black opacity-50"></button>
+                    <button id="gallery-4" class="cursor-pointer w-[10px] h-[10px] rounded-full bg-black opacity-50"></button>
+                    <button id="gallery-5" class="cursor-pointer w-[10px] h-[10px] rounded-full bg-black opacity-50"></button>
+                </div>
+            </div>
+            <div class="flex flex-col justify-center">
+                <h1 class="font-headings text-primary font-bold pb-[30px] md:text-left text-center md:text-7xl text-3xl">Wild Blueberry!</h1>
+                <p class="font-body md:text-[20px] text-[16px] pb-[30px]">Phenomenal flavor, straight out of the freezer! Snack'n Waffles are ready to eat, already sweet making them the perfect breakfast, lunch and snack, no matter how much else you have on your plate!</p>
+                <ul class="list-[circle] font-body md:text-[18px] text-[16px] md:pl-[70px] pl-[30px] leading-[40px]">
+                    <li>6 individually wrapped Snack'n Waffles per box</li>
+                    <li>42% less sugar than waffles with syrup</li>
+                    <li>5g of protein</li>
+                    <li>Made in a nut free facility</li>
+                    <li>No artificial flavors, preservatives or colors added</li>
+                    <li>No high fructose corn syrup</li>
+                </ul>
+                <details id="details-first" class="flex flex-col items-center justify-center font-body">
+                    <summary class="border-b border-border-subtle cursor-pointer list-none w-full h-[58px] flex items-center justify-between font-bold uppercase tracking-widest">
+                        <span>Ingredients</span>
+                        <span>
+                            <svg id="details-svg-first" class="details-svg fill-black h-[18px]" viewBox="0 0 9 15">
+                                <path fill-rule="evenodd" d="M6.875 7.066L.87 1.06 1.93 0l6.006 6.005L7.94 6 9 7.06l-.004.006.005.005-1.06 1.06-.006-.004-6.005 6.005-1.061-1.06 6.005-6.006z"></path>
+                            </svg>
+                        </span>
+                    </summary>
+                    <div class="flex flex-col gap-[24px] py-[24px]">
+                        <p class="text-[16px]">Organic Whole Wheat Flour, Enriched Wheat Flour (Wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Beet Sugar, Whole Eggs, Palm Fruit Oil RSPO*, Non-Fat Milk, Blueberry Pieces (Sugar, Organic Wheat Flour, Canola Oil, Wheat Starch, Dextrose, Colored with Fruit Juice, Natural Flavor, Blueberry Solids, Sodium Bicarbonate), Yeast, Butter (Cream, Salt), Salt, Wheat Protein, Natural Flavor, Enzymes. *Certified Sustainable Palm Oil.</p>
+                        <h3 class="font-bold">CONTAINS: MILK, EGG, AND WHEAT.</h3>                    
+                    </div>
+                </details>
+                <details id="details-second" class="flex flex-col items-center justify-center font-body">
+                    <summary class="border-b border-border-subtle cursor-pointer list-none w-full h-[58px] flex items-center justify-between font-bold uppercase tracking-widest">
+                        <span>Nutrition</span>
+                        <span>
+                            <svg id="details-svg-second" class="fill-black h-[18px]" viewBox="0 0 9 15">
+                                <path fill-rule="evenodd" d="M6.875 7.066L.87 1.06 1.93 0l6.006 6.005L7.94 6 9 7.06l-.004.006.005.005-1.06 1.06-.006-.004-6.005 6.005-1.061-1.06 6.005-6.006z"></path>
+                            </svg>
+                        </span>
+                    </summary>
+                    <div class="flex flex-col gap-[24px] py-[24px]">
+                        <table class="border border-border-subtle p-[10px]">
+                            <tr class="bg-[#f9fafb] border-b border-border-subtle p-[10px] text-left text-balance">
+                                <th>WILD BLUEBERRY RETAIL NUTRITION FACTS</th>
+                                <th></th>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>6 servings per container</td>
+                                <td></td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Serving Size</td>
+                                <td>1 Waffle (55g)</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Calories</td>
+                                <td>200</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Total Fat</td>
+                                <td>8g (10%DV)</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Saturated Fat</td>
+                                <td>3g (20%DV)</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Trans Fat</td>
+                                <td>0g</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Cholesterol</td>
+                                <td>25mg (8%DV)</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Sodium</td>
+                                <td>230mg (10%DV)</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Total Carbohydrate</td>
+                                <td>30g (11%DV)</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Dietary Fiber</td>
+                                <td>2g (7%DV)</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Total Sugars</td>
+                                <td>12g</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td></td>
+                                <td>Includes 11g Added Sugars (22%DV)</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Protein</td>
+                                <td>5g (10%DV)</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Vitamin D</td>
+                                <td>0%</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Calcium</td>
+                                <td>2%</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Potassium</td>
+                                <td>2%</td>
+                            </tr>
+                            <tr class="h-[50px] border-b border-border-subtle transition hover:bg-[#f9fafb]">
+                                <td>Iron</td>
+                                <td>6%</td>
+                            </tr>
+                        </table>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- PARALLAX -->
+
+        <section class="parallax-section">
+            <img src="images/Lunch.jpg" alt="" class="parallax-img">
+        </section>
+
+        <!-- MORE FLAVORS -->
+
+        <section class="flex flex-col text-center px-[8%] py-[100px]">
+            <h3 class="text-primary font-headings md:text-3xl text-2xl uppercase font-semibold">More Flavors to Love</h3>
+            <div class="flex md:flex-row flex-col items-center justify-center">
+                <div class="md:w-[450px] h-min transition hover:scale-110 cursor-pointer">
+                    <img id="maple-img" src="images/ButteryMaple1.png" alt="">
+                </div>
+                <div class="md:w-[450px] h-min transition hover:scale-110 cursor-pointer">
+                    <img id="cinnamon-img" src="images/SweetCinnamon1_ad172638-0033-4858-9f8e-ab838d62bd7e.png" alt="">
+                </div>
+            </div>
+        </section>
+
+        <!-- TESTIMONIALS -->
+
+        <section class="bg-secondary font-body py-[300px] px-[8%] flex flex-col justify-center items-center relative">
+            <div class="flex-1 flex items-center justify-center">                
+                <div id="testimonial-1" class="bg-white rounded-[80px] w-full py-[50px] px-[50px] flex flex-col gap-[15px] text-center">
+                    <div class="flex justify-center gap-[5px]">
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                    </div>
+                    <p class="text-[18px] text-border">"Your wild blueberry waffles are delicious!"</p>
+                    <h4 class="font-bold uppercase text-[16px]">Diane, IL</h4>
+                </div>
+                <!-- <div id="testimonial-2" class="bg-white rounded-[80px] w-full py-[50px] px-[50px] flex flex-col gap-[15px] text-center">
+                    <div class="flex justify-center gap-[5px]">
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                    </div>
+                    <p class="text-[18px]">"I had the wild blueberry waffles at my friends house and love them."</p>
+                    <h4 class="font-bold uppercase text-[16px]">Julia, NC</h4>
+                </div> -->
+                <!-- <div id="testimonial-3" class="bg-white rounded-[80px] w-full py-[50px] px-[50px] flex flex-col gap-[15px] text-center">
+                    <div class="flex justify-center gap-[5px]">
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                    </div>
+                    <p class="text-[18px]">"My family really loves it. We usually get it from grab and go meal from school. And that’s not enough because it was so so good. Really want to try the other flavor. Thank you."</p>
+                    <h4 class="font-bold uppercase text-[16px]">Grace, CA</h4>
+                </div> -->
+                <!-- <div id="testimonial-4" class="bg-white rounded-[80px] w-full py-[50px] px-[50px] flex flex-col gap-[15px] text-center">
+                    <div class="flex justify-center gap-[5px]">
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                        <svg class="w-[20px] h-[20px]" fill="#685bc7" aria-hidden="true">
+                            <use href="#icon-star"/>
+                        </svg>
+                    </div>
+                    <p class="text-[18px]">"I was introduced to your Blueberry waffles during cover when Dare County school gave out free breakfast to all kids. They are truly amazing"</p>
+                    <h4 class="font-bold uppercase text-[16px]">Kitty, NC</h4>
+                </div> -->
+            </div>
+
+            <div class="absolute bottom-[120px] left-0 w-full flex justify-center gap-[10px]">
+                <button class="cursor-pointer w-[20px] h-[5px] bg-black"></button>
+                <button class="cursor-pointer w-[20px] h-[5px] bg-black opacity-50"></button>
+                <button class="cursor-pointer w-[20px] h-[5px] bg-black opacity-50"></button>
+                <button class="cursor-pointer w-[20px] h-[5px] bg-black opacity-50"></button>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+
+        <footer class="bg-primary py-[50px] text-white px-[10%] flex flex-col gap-[30px] justify-center items-center">
+            <h3 class="pt-[50px] flex gap-7 text-white uppercase font-headings font-bold tracking-widest text-[25px] justify-center">Stay in Touch</h3>
+            <input type="search" placeholder="enter your email" class="text-[16px] h-[40px] px-[15px] font-medium font-body text-[16px] border-2 border-white outline-0 rounded-full w-full lg:w-[600px] text-dark">
+            <button class="cursor-pointer bg-accent rounded-full w-full lg:w-[600px] uppercase h-[40px] px-[15px] text-[14px] font-body tracking-widest">Subscribe</button>
+            
+            <ul class="py-[30px] flex md:flex-row flex-col gap-[50px] text-white uppercase font-headings font-bold tracking-widest text-[20px] justify-between text-center">
+                <li class="transition hover:rotate-3 hover:scale-110"><a href="">Snack'N Waffles</a></li>
+                <li class="transition hover:rotate-3 hover:scale-110"><a href="">Stuffed</a></li>
+                <li class="transition hover:rotate-3 hover:scale-110"><a href="">Find Us</a></li>
+                <li class="transition hover:rotate-3 hover:scale-110"><a href="">Food Service</a></li>
+                <li class="transition hover:rotate-3 hover:scale-110"><a href="">About Us</a></li>
+                <li class="transition hover:rotate-3 hover:scale-110"><a href="">FAQ</a></li>
+                <li class="transition hover:rotate-3 hover:scale-110"><a href="">Contact</a></li>
+            </ul>
+
+            <div>
+                <img class="w-[107px]" src="images/Color_320x.png" alt="">
+            </div>
+
+            <ul style="display: flex; align-items: center; justify-content: center; gap: 25px;">
+                <li>
+                    <a href="https://www.instagram.com/snacknwaffles/" target="_blank" rel="noopener">
+                        <svg height="40" viewBox="0 0 24 24" fill="white">
+                            <use href="#icon-instagram"/>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/SnacknWafflesOfficial" target="_blank" rel="noopener">
+                        <svg height="40" viewBox="0 0 24 24" fill="white">
+                            <use href="#icon-facebook"/>
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.tiktok.com/@snacknwaffles" target="_blank" rel="noopener">
+                        <svg height="40" viewBox="0 0 24 24" fill="white">
+                            <use href="#icon-tiktok"/>
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+
+            <p class="font-headings text-[14px]">Stuffed Snack'n Waffles: Protected by U.S. Patent US US 11,910,799 & other pending patent applications.</p>
+
+            <p class="font-headings font-bold uppercase pt-[50px]">© Snack'n Waffles 2026</p>
+        </footer>
+    </main>
+
+    <script src="scripts.js"></script>
+    
+</body>
+</html>
